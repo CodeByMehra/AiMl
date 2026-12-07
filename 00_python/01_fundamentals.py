@@ -10,3 +10,6 @@ name = "Vishal" # name of thevariable is known as identifier
 # operators
 # arithmatic , Relational/comparison, Assignment, Logical
 
+# taking user input:
+a = input(" Enter value of a: ")
+print(a)
