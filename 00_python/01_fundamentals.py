@@ -4,3 +4,4 @@
 name = "Vishal" # name of thevariable is known as identifier
 
 # Data Types:
+# integer. string, float, boolean None
