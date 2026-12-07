@@ -11,7 +11,7 @@ def average():
     c = input ("Enter value for third number: " )
     sum = int(a)+int(b)+int(c)
     average = sum/3
-    print(f"average of numbers is {average}")
+    print(f"average of numbers is {average}") 
 
 
 average()
