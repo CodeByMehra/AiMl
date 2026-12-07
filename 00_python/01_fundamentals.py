@@ -13,3 +13,6 @@ name = "Vishal" # name of thevariable is known as identifier
 # taking user input:
 a = input(" Enter value of a: ")
 print(a)
+
+# conditional statements : if , elif, else
+
