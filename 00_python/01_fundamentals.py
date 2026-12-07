@@ -33,3 +33,5 @@ for i in range(5): # passing 5 as highest value
 # Range function: 
 # it help in generating sequences, by default we write 3 parrameters in it
 # range(starting, stopping, step value) , stop value is always compulsory
+# eg. range (5) will go to 0,1,2,3,4
+
