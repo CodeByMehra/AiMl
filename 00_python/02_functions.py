@@ -15,3 +15,6 @@ def average():
 
 
 average()
+
+# lambda function ":  this is small anonymous function"
+sum = lambda x : x+2
