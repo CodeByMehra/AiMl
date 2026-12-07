@@ -17,3 +17,6 @@ print(a)
 # conditional statements : if , elif, else
 
 # match-case (alternative for if else)
+
+# Loops (while loop, for loop)
+
