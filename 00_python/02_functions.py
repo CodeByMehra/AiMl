@@ -13,7 +13,6 @@ def average():
     average = sum/3
     print(f"average of numbers is {average}") 
 
-
 average()
 
 # lambda function ":  this is small anonymous function"
