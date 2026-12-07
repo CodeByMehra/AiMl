@@ -20,3 +20,16 @@ print(a)
 
 # Loops (while loop, for loop)
 
+#for loop
+
+string = "hello"
+for var in string:
+    print(var)
+    
+for i in range(5): # passing 5 as highest value
+    print(i)
+
+
+# Range function: 
+# it help in generating sequences, by default we write 3 parrameters in it
+# range(starting, stopping, step value) , stop value is always compulsory
