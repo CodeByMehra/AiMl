@@ -27,7 +27,7 @@ print (type(tuple2))
 
 
 
-# Dictionaries {}
+# Dictionaries {} -mutable
 # key:value pairs [keys are always unique]
 
 dict = {
@@ -37,3 +37,16 @@ dict = {
 }
 
 print(dict["subjects"])
+
+# methods
+# .keys() : return all keys
+# .values() : return all values
+#.items()  : return key value pairs
+# .get(val) : return val according to key
+# . update(new_item) : add new item to dict
+
+
+
+
+# sets{} - a set can be mutable, but it stores elements only of immutable types(strings, tuples etc)
+# collection of unique elements
