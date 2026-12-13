@@ -1,3 +1,4 @@
+# strings are immutable
 # operations in strings
 # slicing
 word = "Hey coder"
