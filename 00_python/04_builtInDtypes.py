@@ -50,3 +50,13 @@ print(dict["subjects"])
 
 # sets{} - a set can be mutable, but it stores elements only of immutable types(strings, tuples etc)
 # collection of unique elements
+# emptyset = {} - wrong and give data type output as dictionary
+# emptyset = set() - right to create empty set, set() working as constructor function for set
+
+# set methods
+# .add(val)
+# .remove(val)
+# .clear() : empties the set
+# .pop() : removes a random value
+# .union(set2) : returns new union
+# .intersections(set) : returns new intersection
