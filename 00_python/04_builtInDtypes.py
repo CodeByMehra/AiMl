@@ -20,3 +20,20 @@ print(type(tuple))
 # to store single vale use comma
 tuple2= (1,)
 print (type(tuple2))
+
+#tuple methods
+# - .index(val) : return first occurance idx of passed val
+# -.count(val)  : count total occurances 
+
+
+
+# Dictionaries {}
+# key:value pairs [keys are always unique]
+
+dict = {
+    "name" : "Vishal Mehra",
+    "CGPA" : 7.2,
+    "subjects" : ["math", "dsa"]
+}
+
+print(dict["subjects"])
