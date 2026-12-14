@@ -22,5 +22,11 @@ acc1 = BankAccount("vishal", 17000)
 # but in python , it is just for convention and we can access it using underscore
 print(acc1._balance)  # for protected only, private cannot be accessed like this
 
+#print(acc1._BankAccount__balance)  # to access balance if it was private
+
 # how To give access of private from oustside of class
 # for this, we use special functions named getters and setters , means a function in the class to set or get value can used outside
+
+
+
+# INHERITANCE
