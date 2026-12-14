@@ -30,3 +30,27 @@ print(acc1._balance)  # for protected only, private cannot be accessed like this
 
 
 # INHERITANCE
+class Employee:
+    startTime = "10AM"
+    endTime = "6PM"
+    
+class Teacher(Employee):
+    def __init__(self, subject):
+        self.subject = subject
+        
+        
+t1 = Teacher("Math")
+print(t1.subject, t1.endTime)
+
+#types
+# single level inheritance - parent-child
+# multilevel - parent - child - child of child
+# multiple inheritance - class made from 2 or more classes
+
+
+# Abstraction
+
+
+# polymorphism
+# here function overriding is used - redifining of same function in child class
+
